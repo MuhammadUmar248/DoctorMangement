@@ -21,3 +21,11 @@ venv/
 
 # Vercel build cache (if any)
 .vercel/
+
+# GitHub tokens and sensitive files
+github_pat_*
+*.pub
+
+# Temporary files
+*.tmp
+*.temp
